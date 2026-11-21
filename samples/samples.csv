@@ -1,0 +1,9 @@
+case,file,id_type,guest_name,expected_result,expected_reason
+nin_good_01,nin_good_01.jpg,NIN,Emeka Adeyemi,Verified,
+drivers_license_good_01,drivers_license_good_01.jpg,DRIVERS_LICENSE,Chinedu Eze,Verified,
+passport_good_01,passport_good_01.jpg,PASSPORT,Emeka Eze,Verified,
+passport_expired_01,passport_expired_01.jpg,PASSPORT,Funke Bello,Rejected,expired_id
+nin_blurry_01,nin_blurry_01.jpg,NIN,Funke Lawal,Needs review,blurry_image
+drivers_license_cut_off_01,drivers_license_cut_off_01.jpg,DRIVERS_LICENSE,Amina Eze,Needs review,blurry_image
+nin_good_01 wrong name,nin_good_01.jpg,NIN,Somebody Different,Rejected,name_mismatch
+nin_good_01 (VOTERS_CARD),nin_good_01.jpg,VOTERS_CARD,Emeka Adeyemi,Rejected,unsupported_document
